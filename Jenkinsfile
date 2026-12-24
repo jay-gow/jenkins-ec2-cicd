@@ -20,7 +20,7 @@ pipeline {
                 sh '''
                 docker stop helloworld || true
                 docker rm helloworld || true
-                docker run -d -p 8080:80 --name helloworld helloworld
+                docker run -d -p 8081:80 --name helloworld helloworld
                 '''
             }
         }
